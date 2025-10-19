@@ -1,0 +1,3 @@
+[workspace]
+members = ["core", "crypto", "file-io", "cli", "gui"]
+resolver = "2"

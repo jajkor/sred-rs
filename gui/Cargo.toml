@@ -1,0 +1,11 @@
+[package]
+name = "sred-gui"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "sred-gui"
+path = "src/main.rs"
+
+[dependencies]
+sred-core = { path = "../core" }

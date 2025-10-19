@@ -1,0 +1,8 @@
+[package]
+name = "sred-core"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sred-crypto = { path = "../crypto"}
+sred-file-io = { path = "../file-io"}
